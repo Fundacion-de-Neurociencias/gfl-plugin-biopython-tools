@@ -1,0 +1,54 @@
+Metadata-Version: 2.4
+Name: gfl-plugin-biopython-tools
+Version: 0.1.0
+Summary: A GFL plugin wrapper for Biopython functionalities
+Author-email: GeneForge Developer <developer@geneforge.com>
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: biopython>=1.78
+Provides-Extra: test
+Requires-Dist: pytest>=6.0; extra == "test"
+Requires-Dist: pytest-cov>=2.10; extra == "test"
+
+# gfl-plugin-biopython-tools
+
+A GFL plugin wrapper for key Biopython functionalities.
+
+## Description
+
+This plugin provides a wrapper for Biopython functions to be used within the GeneForgeLang ecosystem. It exposes key bioinformatics functionalities as GFL plugin methods.
+
+## Installation
+
+```bash
+pip install gfl-plugin-biopython-tools
+```
+
+## Usage
+
+After installation, the plugin will be automatically discovered by GFL through entry points.
+
+### Methods
+
+1. `translate_dna(params)`: Translates a DNA sequence to a protein sequence
+   - Input: `{'dna_sequence': 'ATGCGATCG'}` 
+   - Output: `{'protein_sequence': 'MRS'}`
+
+2. `gc_content(params)`: Calculates the GC content percentage of a DNA sequence
+   - Input: `{'dna_sequence': 'ATGCGATCG'}` 
+   - Output: `{'gc_content': 55.56}`
+
+## Requirements
+
+- Python >= 3.8
+- biopython >= 1.78
+- gfl-core (for PluginBase class)
+
+## Development
+
+To install in development mode:
+
+```bash
+pip install -e .
+```

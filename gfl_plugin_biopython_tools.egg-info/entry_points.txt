@@ -1,0 +1,2 @@
+[gfl.plugins]
+biopython-tools = gfl_plugin_biopython_tools.plugin:BiopythonToolsPlugin

@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+gfl_plugin_biopython_tools/__init__.py
+gfl_plugin_biopython_tools/plugin.py
+gfl_plugin_biopython_tools.egg-info/PKG-INFO
+gfl_plugin_biopython_tools.egg-info/SOURCES.txt
+gfl_plugin_biopython_tools.egg-info/dependency_links.txt
+gfl_plugin_biopython_tools.egg-info/entry_points.txt
+gfl_plugin_biopython_tools.egg-info/requires.txt
+gfl_plugin_biopython_tools.egg-info/top_level.txt
+tests/test_plugin.py
